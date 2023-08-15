@@ -22,6 +22,9 @@ Para definir a posição do sprite, podemos faze-lo da seguinte forma:
 `nomedosprite.x = <posiçãoHorizontal>;`
 `nomedosprite.y = <posiçãoVertical>;`
 
+Da mesma forma que usamos o `loadGraphic()` na criação do sprite, podemos fazer com as posições da seguinte forma:
+`var nomedosprite:FlxSprite = new FlxSprite(x, y)`
+
 Podemos centralizar um sprite usando:
 `nomedosprite.screenCenter();`
 
@@ -29,3 +32,7 @@ Podemos centralizar um sprite usando:
 
 No PlayState temos duas câmeras, a `camHUD`, onde ficam todas as informações do HUD, como as setas, a barra de HP e afins, e a `camGame`, que é onde os personagens e o estágio ficam. Para definir em qual dessas câmeras o seu sprite ficará, use:
 `nomedosprite.cameras = [<câmera>];`
+
+## Criando um Sprite Animado
+
+Para fazer com que seu sprite seja animado, 

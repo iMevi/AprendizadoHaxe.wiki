@@ -28,3 +28,6 @@ Para criar uma variável é simples, você precisa fazer o seguinte código:
 `var` significa que você está criando uma variável
 `:` significa que você está dizendo qual tipo de variável você está criando
 `=` significa que você está atribuindo um valor para a variável
+
+Exemplos:
+`var nome:String = 'Carlos';`

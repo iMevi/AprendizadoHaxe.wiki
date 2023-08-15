@@ -30,4 +30,8 @@ Para criar uma variável é simples, você precisa fazer o seguinte código:
 `=` significa que você está atribuindo um valor para a variável
 
 Exemplos:
-`var nome:String = 'Carlos';`
+```
+var nome:String = 'Carlos';
+var idade:Int = 18;
+var saldo:Float = 20,00;
+```

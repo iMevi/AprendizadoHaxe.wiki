@@ -35,4 +35,15 @@ No PlayState temos duas câmeras, a `camHUD`, onde ficam todas as informações 
 
 ## Criando um Sprite Animado
 
-Para fazer com que seu sprite seja animado, 
+Para fazer com que seu sprite seja animado, precisamos que ele possua o arquivo de imagem SpriteSheet, onde contêm todos os frames do sprite, e também do arquivo XML, onde separam todos os frames por coordenadas. Para adicionar os frames ao sprite, usamos o seguinte código:
+`nomedosprite.frames = Paths.getFrames('localDoSprite');`
+
+Após isso precisamos adicionar um prefixo para as animações, e fazemos isso da seguinte forma:
+`nomedosprite.animation.addByPrefix('<nomeDaAnimação', '<nomeDaAnimaçãoNoXML>', <quantidadeDeFramesPorQuadros>);`
+
+É necessário fazer isso para cada animação que o sprite terá.
+
+## Executando a animação
+
+Para executar a animação do sprite, usamos o seguinte código:
+nomedosprite.animation.play('<nomeDaAnimação>');

@@ -1,0 +1,3 @@
+# Introdução
+
+Bem vindo, bem vinda ou bem vinde ao guia de aprendizado Haxe! Este guia foi destinado a todos interessados em aprender esta bela linguagem que pra quem já tem experiência com outras linguagens deve achar uma bagunça. Antes de tudo, saiba que você é sim capaz de aprender, apenas precisa respeitar seu tempo, cada pessoa tem seu próprio tempo para aprender e ter um tempo maior não te faz uma pessoa burra.

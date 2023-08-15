@@ -1,6 +1,6 @@
 O que é preciso saber para modificar o FNF
 
-# Criando Um Sprite
+## Criando Um Sprite
 
 Para criar um sprite, usamos o tipo de variável `FlxSprite`, onde armazena as posições `x` e `y` e o gráfico do sprite. Para criar um sprite, use o seguinte código:
 `var nomedosprite:FlxSprite = new FlxSprite();`
@@ -24,3 +24,5 @@ Para definir a posição do sprite, podemos faze-lo da seguinte forma:
 
 Podemos centralizar um sprite usando:
 `nomedosprite.screenCenter();`
+
+#

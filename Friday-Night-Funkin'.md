@@ -28,4 +28,4 @@ Podemos centralizar um sprite usando:
 ## Definindo a Câmera do Sprite (Apenas no PlayState)
 
 No PlayState temos duas câmeras, a `camHUD`, onde ficam todas as informações do HUD, como as setas, a barra de HP e afins, e a `camGame`, que é onde os personagens e o estágio ficam. Para definir em qual dessas câmeras o seu sprite ficará, use:
-`nomedosprite.cameras = <câmera>;`
+`nomedosprite.cameras = [<câmera>];`

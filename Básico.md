@@ -20,7 +20,6 @@ Variáveis que armazenam os valores true (verdadeiro) e false (falso)
 Em Haxe podemos ter outros tipos de variáveis, como no HaxeFlixel, que temos variáveis como `FlxSprite`, mas isso veremos mais para frente
 
 ## Como criar uma variável
-
 Para criar uma variável é simples, você precisa fazer o seguinte código:
 `var <nomeDaVariável:<tipoDeVariável> = <valor>;`
 
@@ -67,22 +66,38 @@ if(<condição>) {
 ```
 Dessa forma podemos dizer para o computador para executar um código se uma condição é atendida, senão, executar outro código caso outra condição é atendida.
 
+Para dizer qual condição deve ser atendida, podemos fazer das seguintes formas:
+
+### `==`
+Diz se algo deve ser igual a um valor
+
+### `!=`
+Diz se algo não é igual a um valor
+
+### `>`
+Diz se algo é maior do que um valor
+
+### `<`
+Diz se algo é menor do que um valor
+
 # Funções
 Básico de funções em Haxe.
 
 ## Funções Básicas
-
 Em Haxe temos algumas funções básicas que podem nos ajudar de diversas formas, como:
 
 ### `trace();`
 Função para exibir uma informação no console
 
 ## Criando uma função
-
 Nós também podemos criar funções para utilizá-las sempre que quisermos. Elas são úteis para facilitar o uso de várias linhas de código, ao invés de reescrevermos várias linhas que fazem quase a mesma coisa, podemos criar uma função com elas e sempre que precisarmos usar esses códigos apenas precisaremos chamar a função.
 
 Exemplo:
 ```haxe
-function abrirPorta() {
-    if()
+function abrirPorta() { //Abre uma função
+    if(porta == fechada) { //Verifica se a porta está fechada
+        trace('Abrindo porta...'); //Exibe o texto no console
+        porta = aberta; //Define a porta como aberta
+    }
+}
 ```

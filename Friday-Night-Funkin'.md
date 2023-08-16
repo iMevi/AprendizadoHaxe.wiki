@@ -1,5 +1,5 @@
 O que é preciso saber para modificar o FNF
-# Criação
+# Sprites
 ## Criando o Sprite
 
 Para criar um sprite, usamos o tipo de variável `FlxSprite`, onde armazena as posições `x` e `y` e o gráfico do sprite. Para criar um sprite, use o seguinte código:

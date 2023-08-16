@@ -61,7 +61,7 @@ nomedosprite.frames = Paths.getFrames('localDoSprite');
 
 Após isso precisamos adicionar um prefixo para as animações, e fazemos isso da seguinte forma:
 ```haxe
-nomedosprite.animation.addByPrefix('<nomeDaAnimação', '<nomeDaAnimaçãoNoXML>', <quantidadeDeFramesPorQuadros>);
+nomedosprite.animation.addByPrefix('<nomeDaAnimação', '<nomeDaAnimaçãoNoXML>', <quantidadeDeFramesPorQuadros>, <bool:Looping?>);
 ```
 
 

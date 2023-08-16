@@ -44,13 +44,13 @@ As condições são extremamente úteis e muito usadas em qualquer linguagem de 
 ## Como criar uma condição
 Para criar uma condição, usamos `if`, e fazemos isso de acordo com o seguinte modelo:
 ```haxe
-if(<condição>) {
+if (<condição>) {
     <código>;
 }
 ```
 Também podemos usar `else`, que executa um comando caso não atenda a condição posta.
 ```haxe
-if(<condição>) {
+if (<condição>) {
     <código>;
 } else {
     <código>;
@@ -58,9 +58,9 @@ if(<condição>) {
 ```
 Também é possível misturar o `else` com `if` da seguinte forma:
 ```haxe
-if(<condição>) {
+if (<condição>) {
     <código>;
-} else if(<condição>) {
+} else if (<condição>) {
     <código>;
 }
 ```

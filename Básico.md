@@ -1,30 +1,30 @@
 # Variáveis
-Variáveis são uma forma de armazenar um valor para usá-lo no código, são úteis para definir coisas, guardar um valor para um uso futuro e encurtar um código para uso frequente
+Variáveis são uma forma de armazenar um valor para usá-lo no código, são úteis para definir coisas, guardar um valor para um uso futuro e encurtar um código para uso frequente.
 
 ## Tipos de variáveis
 Na linguagem Haxe, temos 4 principais tipos de variáveis:
 
 ### `String`
-Variáveis que armazenam um texto
+Variáveis que armazenam um texto;
 
 ### `Int`
-Variáveis que armazenam um número inteiro
+Variáveis que armazenam um número inteiro;
 
 ### `Float`
-Variáveis que armazenam um número racional
+Variáveis que armazenam um número racional;
 
 ### `Bool`
-Variáveis que armazenam os valores true (verdadeiro) e false (falso)
+Variáveis que armazenam os valores true (verdadeiro) e false (falso).
 
-Em Haxe podemos ter outros tipos de variáveis, como no HaxeFlixel, que temos variáveis como `FlxSprite`, mas isso veremos mais para frente
+Em Haxe podemos ter outros tipos de variáveis, como no HaxeFlixel, que temos variáveis como `FlxSprite`, mas isso veremos mais para frente.
 
 ## Como criar uma variável
 Para criar uma variável é simples, você precisa fazer o seguinte código:
 `var <nomeDaVariável:<tipoDeVariável> = <valor>;`
 
-`var` significa que você está criando uma variável
-`:` significa que você está dizendo qual tipo de variável você está criando
-`=` significa que você está atribuindo um valor para a variável
+`var` significa que você está criando uma variável;
+`:` significa que você está dizendo qual tipo de variável você está criando;
+`=` significa que você está atribuindo um valor para a variável.
 
 Exemplos:
 ```haxe
@@ -86,7 +86,7 @@ Básico de funções em Haxe.
 Em Haxe temos algumas funções básicas que podem nos ajudar de diversas formas, como:
 
 ### `trace();`
-Função para exibir uma informação no console
+Função para exibir uma informação no console.
 
 ## Criando uma função
 Nós também podemos criar funções para utilizá-las sempre que quisermos. Elas são úteis para facilitar o uso de várias linhas de código, ao invés de reescrevermos várias linhas que fazem quase a mesma coisa, podemos criar uma função com elas e sempre que precisarmos usar esses códigos apenas precisaremos chamar a função.

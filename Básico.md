@@ -1,8 +1,7 @@
 # Variáveis
-Básico de variáveis em Haxe.
+Variáveis são uma forma de armazenar um valor para usá-lo no código, são úteis para definir coisas, guardar um valor para um uso futuro e encurtar um código para uso frequente
 
 ## Tipos de variáveis
-
 Na linguagem Haxe, temos 4 principais tipos de variáveis:
 
 ### `String`

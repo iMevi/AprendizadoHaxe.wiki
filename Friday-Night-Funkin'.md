@@ -19,6 +19,12 @@ var nomedosprite:FlxSprite = new FlxSprite().loadGraphic(Paths.image('localDoSpr
 ```
 Dessa forma você cria e adiciona uma imagem para o sprite na mesma linha.
 
+## Definindo o Tamanho do Sprite:
+Para definir o tamanho do sprite, podemos faze-lo da seguinte forma:
+```
+nomedosprite.setGraphicSize(<largura>, <altura>);
+```
+
 ## Adicionando o Sprite A Tela:
 Com o sprite criado, precisamos adicioná-lo ao jogo. Para fazermos isso, digite o seguinte código:
 ```haxe
@@ -28,12 +34,11 @@ add(nomedosprite);
 ## Definindo a Posição do Sprite:
 Para definir a posição do sprite, podemos faze-lo da seguinte forma:
 ```haxe
-nomedosprite.x = <posiçãoHorizontal>;
-nomedosprite.y = <posiçãoVertical>;
+nomedosprite.setPosition(<posiçãoHorizontal>, <posiçãoVertical>);
 ```
 Da mesma forma que usamos o `loadGraphic()` na criação do sprite, podemos fazer com as posições da seguinte forma:
 ```haxe
-var nomedosprite:FlxSprite = new FlxSprite(x, y)
+var nomedosprite:FlxSprite = new FlxSprite(x, y);
 ```
 
 Podemos centralizar um sprite usando:

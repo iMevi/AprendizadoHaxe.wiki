@@ -34,4 +34,5 @@ Exemplos:
 var nome:String = 'Carlos';
 var idade:Int = 18;
 var saldo:Float = 20,00;
+var vivo:Bool = true;
 ```

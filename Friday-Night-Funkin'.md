@@ -56,7 +56,7 @@ nomedosprite.cameras = [<câmera>];
 
 Para fazer com que seu sprite seja animado, precisamos que ele possua o arquivo de imagem SpriteSheet, onde contêm todos os frames do sprite, e também do arquivo XML, onde separam todos os frames por coordenadas. Para adicionar os frames ao sprite, usamos o seguinte código:
 ```haxe
-nomedosprite.frames = Paths.getFrames('localDoSprite');
+nomedosprite.frames = Paths.getFrames('localDoSprite'); // A função pode variar de acordo com a engine
 ```
 
 Após isso precisamos adicionar um prefixo para as animações, e fazemos isso da seguinte forma:
@@ -72,4 +72,13 @@ nomedosprite.animation.addByPrefix('<nomeDaAnimação', '<nomeDaAnimaçãoNoXML>
 Para executar a animação do sprite, usamos o seguinte código:
 ```haxe
 nomedosprite.animation.play('<nomeDaAnimação>');
+```
+
+## Desenhando uma figura
+
+Nem sempre os sprites são imagens, as vezes queremos apenas fazer uma forma básica, como um retângulo. Para isso usamos a função `makeGraphic`, que pode ser usada tanto ao inicializar a variável `FlxSprite`, quanto definida no código:
+```haxe
+var blackScreen:FlxSprite = new FlxSprite().makeGraphic(1920, 1080, FlxColor.BLACK); // Exemplo ao inicializar a variável
+
+blackScreen.makeGraphic(19020, 1080, FlxColor.BLACK); // Exemplo ao definir o gráfico
 ```

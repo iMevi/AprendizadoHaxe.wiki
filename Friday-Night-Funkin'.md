@@ -8,16 +8,12 @@ var nomedosprite:FlxSprite = new FlxSprite();
 ```
 
 ## Definindo a Imagem do Sprite
-Com o sprite criado, podemos carregar um gráfico para o sprite da seguinte forma:
+Com o sprite criado, podemos carregar um gráfico/imagem para o sprite. Podemos fazer isso tanto ao inicializar a variável `FlxSprite` quanto no meio do código da seguinte forma:
 ```haxe
-nomedosprite.loadGraphic(Paths.image('localDoSprite'));
-```
+var nomedosprite:FlxSprite = new FlxSprite().loadGraphic(Paths.image('localDoSprite')); // Exemplo ao inicializar a variável
 
-Você não precisa necessariamente carregar a imagem depois de criar a variável dele, você também pode criar o sprite da seguinte forma:
-```haxe
-var nomedosprite:FlxSprite = new FlxSprite().loadGraphic(Paths.image('localDoSprite'));
+nomedosprite.loadGraphic(Paths.image('localDoSprite')); // Exemplo definindo o gráfico no código
 ```
-Dessa forma você cria e adiciona uma imagem para o sprite na mesma linha.
 
 ## Definindo o Tamanho do Sprite:
 Para definir o tamanho do sprite, podemos faze-lo da seguinte forma:

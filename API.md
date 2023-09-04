@@ -1,3 +1,29 @@
+# Haxe
+
+## Array
+
+Uma Array é um armazenamento para valores. Você pode acessar usando índices ou com sua API.
+
+Veja também: 
+    - https://haxe.org/manual/std-Array.html
+    - https://haxe.org/manual/lf-array-comprehension.html
+
+### Construtor
+`new()`
+Cria uma nova array.
+
+### Variáveis
+`[apenas leitura] length:Int`
+A largura da Array `this`.
+
+### Métodos
+`concat(a:Array<T>):Array<T>`
+Retorna uma nova Array anexando os elementos de `a` para os elementos da Array `this`.
+Esta operaçãonão modifica a Array `this`.
+Se `a` é uma Array vazia `[]`, uma cópia da Array `this` é retornada.
+Se o tamanho da Array retornada é igual a soma de `this.length` e `a.length`.
+Se `a` é `null`, o resultado não é especificado.
+
 # Flixel
 
 ## [FlxSprite](https://api.haxeflixel.com/flixel/FlxSprite.html)
